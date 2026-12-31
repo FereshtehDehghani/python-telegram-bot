@@ -1,7 +1,7 @@
 from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes, MessageHandler, filters
 
-TOKEN = "9006349541:AAFCnZUJTc1fxUPr23F1E4dkLT79D_IeiJA"
+# TOKEN = "9006349541:AAFCnZUJTc1fxUPr23F1E4dkLT79D_IeiJA"
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(

@@ -4,7 +4,7 @@ from telegram import ForceReply, Update
 from telegram.ext import Application,ApplicationBuilder, CommandHandler, ContextTypes, MessageHandler, filters
 
 
-TOKEN = "9006349541:AAFCnZUJTc1fxUPr23F1E4dkLT79D_IeiJA"
+TOKEN = "9006349541:AAHwUwu69L8496EwJhgCocL-Joe5q-v5svQ"
 
 
 async def start(update:Update,context:ContextTypes.DEFAULT_TYPE):
